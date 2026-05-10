@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+{% block body %}
+    <h1>Register</h1>
+    <form action="/register" method="POST">
+        <input type="text" autcomplete="off" autofocus name="name" placeholder="Name" required>
+        <br>
+            {% for sport in sports %}
+            <input type="radio" name="sports" value="{{ sport }}"> {{ sport }}
+            {% endfor %}
+        <button>Register</button>
+    </form>
+{% endblock %}
